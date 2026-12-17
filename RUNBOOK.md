@@ -12,7 +12,7 @@
 ### Step 1 — Clone and configure
 
 ```bash
-git clone https://github.com/saifsoub/S-OS.git && cd S-OS
+git clone https://github.com/s-os-agency/S-OS.git && cd S-OS
 cp .env.example .env
 nano .env
 ```

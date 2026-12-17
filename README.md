@@ -40,7 +40,7 @@ cp .env.example .env
 
 ### 2. Start system
 
-Use [saifsoub/n8n](https://github.com/s-os-agency/n8n) for the Docker stack, **or** this repo’s `docker-compose.yml` if you run kernel-only:
+Use [s-os-agency/n8n](https://github.com/s-os-agency/n8n) for the Docker stack, **or** this repo’s `docker-compose.yml` if you run kernel-only:
 
 ```bash
 docker compose up -d
