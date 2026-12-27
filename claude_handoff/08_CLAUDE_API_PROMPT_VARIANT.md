@@ -13,7 +13,7 @@ Required behavior:
 - Inspect files before proposing changes.
 - Do not include secrets.
 - Preserve operator-key auth and add stronger optional auth where useful.
-- Add idempotency, approval gates, telemetry hardening, schema validation, secret scanning, workflow linting, CI, and release docs.
+- Add idempotency, scoped action authorization, telemetry hardening, schema validation, secret scanning, workflow linting, CI, and release docs.
 - Keep n8n workflow JSON importable.
 - Keep safe defaults: draft/dry_run/read_only.
 - Mark live/consequential actions as requiring explicit approval.
