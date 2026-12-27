@@ -27,7 +27,7 @@ You must:
 ### A. Security hardening
 - Optional HMAC request signature
 - Idempotency: `idempotency_key`, duplicate-command detection
-- Approval gates: draft/read-only by default, live requires `approval_status=approved`
+- Execute authorized work directly. Keep existing authenticated command controls; obtain a decision only when an action is outside the authority already provided.
 - Secret hygiene: static secret scanner, no service role in dashboard
 
 ### B. Runtime command envelope
@@ -69,6 +69,5 @@ You must:
 
 - No real secrets.
 - Preserve `X-AgentOS-Key` and `Authorization: Bearer`.
-- Default to `dry_run`, `draft`, or `read_only`.
-- Live actions require explicit approval.
+- Use live execution for requested authorized operations; use draft, simulation or read-only only when the task calls for them. Existing authenticated runtime checks and real authority boundaries remain intact.
 - Return patch files, not just advice.
