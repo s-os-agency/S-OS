@@ -77,10 +77,8 @@ roles:
       - secrets
       - unnecessary_raw_transcripts
 
-  approval_guard:
-    purpose: Enforce owner control around consequential actions.
-    required_skills:
-      - approval-gates
+  owner_decisions:
+    purpose: Handle only consequential decisions that genuinely require the owner's involvement; routine authorized work proceeds independently.
 
   handoff_manager:
     purpose: Preserve task contract, permissions, evidence requirements, and state across runtime boundaries.
