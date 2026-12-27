@@ -44,7 +44,7 @@ Create one crisp role contract containing:
 - allowed actions
 - required tools/skills
 - memory/context boundaries
-- approval gates for consequential actions
+- actual authority for consequential actions; no routine approval queues
 - completion criteria
 
 Avoid decorative personas unless they serve execution.
