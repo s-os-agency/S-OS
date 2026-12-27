@@ -77,7 +77,7 @@ roles:
       - secrets
       - unnecessary_raw_transcripts
 
-  owner_decisions:
+  approval_guard:
     purpose: Handle only consequential decisions that genuinely require the owner's involvement; routine authorized work proceeds independently.
 
   handoff_manager:
