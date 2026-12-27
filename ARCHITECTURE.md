@@ -38,7 +38,7 @@ Tables: `os_commands`, `os_events`, `agent_runs`, `eval_results`, `audit_log`
 ### 3. Safe by Default
 
 Safe modes (`draft`, `dry_run`, `read_only`) require no approval.
-Consequential modes (`live`) require an explicit `approval_status: approved` record.
+The existing live command contract uses `approval_status: approved`. Treat actual authorization as the authority for actions, not a request for an additional owner decision for every ordinary operation.
 
 No irreversible action executes without operator intent.
 
@@ -163,7 +163,7 @@ Provider routing in n8n:
 
 ### v0.3 — Live enforcement
 - Idempotency check wired into gateway routing
-- Approval gate enforced in n8n workflow
+- External action authorization enforced by the existing n8n workflow
 - Multi-agent routing (command → capability match → best agent)
 - HMAC request signing optional layer
 
