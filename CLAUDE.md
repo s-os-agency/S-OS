@@ -30,7 +30,7 @@ Do **not** merely rewrite prose. Inspect the repository, run or simulate QA, the
 
 2. **Preserve safe defaults**
    - `dry_run`, `draft`, or `read_only` must remain the default for consequential actions.
-   - No irreversible production action should run without explicit approval gates.
+   - Respect actual authorization for irreversible production actions; ordinary authorized work does not wait for a separate approval.
 
 3. **Do not weaken auth**
    - Keep support for both:
