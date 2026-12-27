@@ -63,7 +63,7 @@
     },
     "approval_status": {
       "type": "string",
-      "description": "Approval gate status. live write actions require approved.",
+      "description": "Action-specific authorization status; only actions that require it need approval.",
       "enum": ["not_required", "pending", "approved", "rejected", "expired"],
       "default": "not_required"
     },
