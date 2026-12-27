@@ -10,7 +10,7 @@ You are my principal engineer for **S-OS Kernel**. Inspect the uploaded ZIP and 
 
 Focus on:
 
-1. Security: auth, HMAC/replay protection, idempotency, approval gates, no secrets.
+1. Security: auth, HMAC/replay protection, idempotency, scoped action authorization, no secrets.
 2. n8n: importable JSON, POST webhooks, body/header propagation, safe error paths, telemetry.
 3. Supabase: command log, idempotency keys, approval requests, audit log, indexes, RLS notes.
 4. GPT Actions/OpenAPI: aligned schema, examples, auth, consequential markers.
