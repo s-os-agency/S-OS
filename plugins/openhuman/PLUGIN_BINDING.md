@@ -17,13 +17,13 @@ The ChatGPT plugin exposes the OpenHuman-style orchestration surface while S-OS 
 - `orchestrate-agent-fleet`
 - `memory-state`
 - `workflow-builder`
-- `approval-gates`
+- External-action authorization (only when genuinely relevant)
 - `deep-research`
 - `agent-handoff`
 
 ## Binding rule
 
-All non-trivial fleet orchestration must enter through:
+Use the following coordination pattern when the task benefits from orchestration; it is not a mandatory sequence or a reason to stop authorized work:
 
 ```
 intent-preserving-execution-loop
@@ -32,7 +32,7 @@ orchestrate-agent-fleet
         ↓
 specialized skills / executors
         ↓
-independent checker
+independent review where useful
         ↓
 evidence
         ↓
@@ -41,7 +41,7 @@ intent revalidation
 memory / closure
 ```
 
-A downstream agent may narrow a subtask but may not redefine the original goal.
+A downstream agent may narrow a subtask but may not redefine the original goal. Execute known authorized tasks directly, and continue independent tasks while resolving genuinely necessary external decisions.
 
 ## Source-of-truth hierarchy
 
