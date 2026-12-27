@@ -25,14 +25,16 @@ Key requirements: Minimum 32 chars, randomly generated: `openssl rand -base64 32
 
 ---
 
-## Approval Gates
+## Existing execution modes and authorization
+
+The table describes the current API contract. Authorized routine work should be dispatched directly; this is not a request for a second owner approval. Keep the authenticated runtime boundary and consequential-action authorization intact.
 
 | Mode | Description | Live Writes? |
 |------|-------------|-------------|
 | `draft` | Design/plan only | No |
 | `dry_run` | Simulate, no side effects | No |
 | `read_only` | Read Supabase, no mutations | No |
-| `live` | Full execution | Yes — requires `approval_status=approved` |
+| `live` | Full execution | Yes — the current runtime contract uses `approval_status=approved` |
 
 ---
 
