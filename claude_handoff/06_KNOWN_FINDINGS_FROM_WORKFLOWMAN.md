@@ -6,7 +6,7 @@
 2. **Version drift likely remains** — README references `v0.1.3.3`
 3. **No robust idempotency layer** — duplicate webhook calls could trigger duplicate actions
 4. **No replay protection** — operator-key auth does not stop captured request replay
-5. **Approval gates need formalization**
+5. **External-action authorization should reflect actual granted authority**
 6. **Dashboard security should be reviewed**
 7. **Supabase security needs review** — validate RLS/policy choices
 
