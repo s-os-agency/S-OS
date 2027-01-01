@@ -1,5 +1,8 @@
 # S-OS — Control Plane
 
+[MotionSites showcase (HTML)](./showcase.html) — interactive repository front door.
+
+
 [![Kernel](https://img.shields.io/badge/kernel-v0.2.0-blue)](MANIFEST.json)
 [![Stack](https://img.shields.io/badge/stack-n8n%20%2B%20Supabase%20%2B%20Docker-0f766e)](docs/ECOSYSTEM.md)
 
